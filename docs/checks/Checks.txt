@@ -1,0 +1,8 @@
+Profile storage passed
+F75 CLI parameters passed
+S75 Pro USB payload passed
+S75 Pro 2.4 GHz payload passed
+Toolkit status parsing passed (sample)
+Preset, swatch, brightness, saved profile and key test passed
+S75 Pro: bluetooth / False / Cắm USB-C hoặc dùng đầu thu 2.4 GHz để ghi đèn.
+F75: bluetooth / False / Cắm USB-C hoặc dùng đầu thu 2.4 GHz để ghi đèn.

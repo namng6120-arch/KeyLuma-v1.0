@@ -1,0 +1,8 @@
+Profile storage passed
+F75 mode patch passed
+S75 Pro USB payload passed
+S75 Pro 2.4 GHz payload passed
+Per-key colors, Base/Fn mappings, stable macro slots and animated TFT encoding passed
+Preset, swatch, brightness, saved profile and key test passed
+S75 Pro: bluetooth / False / Cắm USB-C hoặc dùng đầu thu 2.4 GHz để ghi cấu hình.
+F75: bluetooth / False / Cắm USB-C hoặc dùng đầu thu 2.4 GHz để ghi cấu hình.

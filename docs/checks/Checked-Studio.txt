@@ -1,0 +1,14 @@
+Profile storage and model-specific drafts passed
+F75 mode patch passed
+S75 Pro USB payload passed
+S75 Pro 2.4 GHz payload passed
+Per-key colors, Base/Fn mappings, stable macro slots and animated TFT encoding passed
+Model names, shared-ID disambiguation and optional keyboard layouts passed
+Preset, swatch, brightness, saved profile and key test passed
+All nine Studio pages, GIF export/decode, animated per-key sampling, masks, brightness, timeline retention, port release, and connection selection passed
+AULA S75 Pro: bluetooth / False / Cắm USB-C hoặc dùng đầu thu 2.4 GHz để ghi cấu hình.
+AULA F75: bluetooth / False / Cắm USB-C để ghi cấu hình cho mẫu này.
+AULA F75 Max: offline / False / Cắm USB-C cho AULA F75 Max.
+AULA Nova 75: offline / False / Cắm USB-C cho AULA Nova 75.
+AULA L99: offline / False / Cắm USB-C cho AULA L99.
+AULA F99 Pro: offline / False / Cắm USB-C cho AULA F99 Pro.
